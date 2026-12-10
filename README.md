@@ -18,4 +18,4 @@ My SQL practice repository for the Data Engineer transition plan (Month 1).
 
 ## Tables I use most
 
-`film`, `actor`, `customer`, `rental`, `payment`, `inventory`, 'category'
+`film`, `actor`, `customer`, `rental`, `payment`, `inventory`, `category`
